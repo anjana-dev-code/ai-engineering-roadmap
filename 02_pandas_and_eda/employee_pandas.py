@@ -7,7 +7,7 @@ employees = pd.DataFrame({
     "Department": ["IT", "HR", "IT", "Finance", "HR"]
 })
 
-print(employees)
+print("DataFrame:\n",employees)
 
 print("1.the first row:\n", employees.iloc[0])
 
@@ -15,4 +15,20 @@ print("2.the last two rows:\n",employees.iloc[3:5])
 
 print("3.1-3 rows with index lables:\n", employees.loc[1:3])
 
-print("4.only Name and Salary for rows 0 to 2:\n", employees.loc[0:2,["Name", "Salary"]])
+print("4.only Name and Salary for rows 0 to 2:\n",employees.loc[0:2,["Name", "Salary"]])
+
+print("5.employees with salary greater than 40,000:\n",
+employees[employees["Salary"] > 40000])
+
+print("6.employees working in HR:\n",employees[employees["Department"] == "HR"])
+
+print("7.employees older than 22 AND earning more than 40,000:\n", 
+employees[
+    (employees["Age"] > 22) & 
+    (employees["Salary"] > 40000)])
+
+print("8.employees working in IT OR Finance:\n", 
+employees[
+    (employees["Department"] == "IT")|
+    (employees["Department"] == "Finance")
+])
