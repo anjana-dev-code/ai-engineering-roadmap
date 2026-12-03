@@ -8,6 +8,13 @@ store = pd.DataFrame({
 
 print(store)
 
-print("the Product column:\n", store["Product"])
+print("1.the Product column:\n", store["Product"])
 
-print("Product and Price:\n",store[["Product", "Price"]])
+print("2.Product and Price:\n",store[["Product", "Price"]])
+
+Total_Value = store["Price"] * store["Quantity"]
+print("3.Total price:\n", Total_Value)
+
+increase_price = store["Price"] * 1.10
+print("4.10% price increase:\n",increase_price)
+
