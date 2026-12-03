@@ -9,3 +9,5 @@ store = pd.DataFrame({
 print(store)
 
 print("the Product column:\n", store["Product"])
+
+print("Product and Price:\n",store[["Product", "Price"]])
