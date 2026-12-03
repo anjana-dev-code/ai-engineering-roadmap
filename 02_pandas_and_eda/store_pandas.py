@@ -18,3 +18,6 @@ print("3.Total price:\n", Total_Value)
 increase_price = store["Price"] * 1.10
 print("4.10% price increase:\n",increase_price)
 
+print("5. Shape of store:",store.shape)
+print("6. Size of store:", store.size)
+print("7. Data types of store:\n", store.dtypes)
