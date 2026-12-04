@@ -35,3 +35,6 @@ employees[
 
 print("9.Ascending order — smallest to largest:\n",
 employees.sort_values(by="Salary"))
+
+print("10.Salary in Descending order — largest to smallest:\n",
+employees.sort_values(by="Salary", ascending= False))
