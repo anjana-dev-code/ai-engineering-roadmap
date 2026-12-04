@@ -32,3 +32,6 @@ employees[
     (employees["Department"] == "IT")|
     (employees["Department"] == "Finance")
 ])
+
+print("9.Ascending order — smallest to largest:\n",
+employees.sort_values(by="Salary"))
