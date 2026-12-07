@@ -42,8 +42,14 @@ employees.sort_values(by="Salary", ascending= False))
 print("11.Sort employees by Age from highest to lowest:\n",
 employees.sort_values(by="Age", ascending= False))
 
-print("12.the first 3 rows:\n", employees.head(3))
-print("13.the last 2 rows\n:", employees.tail(2))
+print("12.Sort by Department alphabetically and Salary from highest to lowest within each department:\n",
+employees.sort_values(
+    by= ["Department", "Salary"],
+    ascending= [True, False]
+))
 
-print("14. Info:\n",employees.info())
-print("15.Description:\n", employees.describe())
+print("13.the first 3 rows:\n", employees.head(3))
+print("14.the last 2 rows\n:", employees.tail(2))
+
+print("15. Info:\n",employees.info())
+print("16.Description:\n", employees.describe())
