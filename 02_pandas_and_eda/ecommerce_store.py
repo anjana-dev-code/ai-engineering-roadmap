@@ -9,4 +9,8 @@ orders = pd.DataFrame({
     "City": ["Ahmedabad", "Mumbai", "Pune", "Delhi", "Ahmedabad"]
 })
 
-print(orders)
+print("1.Ecommerce store data:",orders)
+
+orders["Total"] = orders["Price"] * orders["Quantity"]
+print("2.Add new column and calculate total:", orders)
+
