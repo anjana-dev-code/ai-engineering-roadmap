@@ -23,3 +23,6 @@ orders.loc[len(orders)] = {
     "City": "Ahmedabad"
 }
 print("3.Add a newly received customer order\n:", orders)
+
+orders.loc[2, "Price"] = 27000
+print("4. Update price:\n", orders)
