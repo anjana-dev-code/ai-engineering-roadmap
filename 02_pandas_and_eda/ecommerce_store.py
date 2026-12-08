@@ -9,8 +9,17 @@ orders = pd.DataFrame({
     "City": ["Ahmedabad", "Mumbai", "Pune", "Delhi", "Ahmedabad"]
 })
 
-print("1.Ecommerce store data:",orders)
+print("1.Ecommerce store data:\n",orders)
 
 orders["Total"] = orders["Price"] * orders["Quantity"]
-print("2.Add new column and calculate total:", orders)
+print("2.Add new column and calculate total:\n", orders)
 
+orders.loc[len(orders)] = {
+    "Order_ID": 106,
+    "Customer": "Diya",
+    "Product": "Smartwatch",
+    "Price": 12000,
+    "Quantity": 1,
+    "City": "Ahmedabad"
+}
+print("3.Add a newly received customer order\n:", orders)
