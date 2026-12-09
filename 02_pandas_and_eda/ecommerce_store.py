@@ -31,5 +31,8 @@ orders.loc[len(orders)] = {
     "Quantity": 1,
     "City": "Ahmedabad"
 }
-print("5.Add a newly received customer order\n:", orders)
+print("6.Add a newly received customer order\n:", orders)
+
+orders = orders.drop(columns=["Discount"])
+print("7.Delete the Discount column:\n", orders)
 
