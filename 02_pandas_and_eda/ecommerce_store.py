@@ -14,6 +14,9 @@ print("1.Ecommerce store data:\n",orders)
 orders["Total"] = orders["Price"] * orders["Quantity"]
 print("2.Add new column and calculate total:\n", orders)
 
+orders["Discount"] = [0, 5, 10, 0, 15]
+print("3:Add a Discount column:\n",orders)
+
 orders.loc[len(orders)] = {
     "Order_ID": 106,
     "Customer": "Diya",
@@ -22,7 +25,7 @@ orders.loc[len(orders)] = {
     "Quantity": 1,
     "City": "Ahmedabad"
 }
-print("3.Add a newly received customer order\n:", orders)
+print("4.Add a newly received customer order\n:", orders)
 
 orders.loc[2, "Price"] = 27000
-print("4. Update price:\n", orders)
+print("5. Update price:\n", orders)
