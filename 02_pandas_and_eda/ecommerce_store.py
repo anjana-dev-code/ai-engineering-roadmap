@@ -36,3 +36,6 @@ print("6.Add a newly received customer order\n:", orders)
 orders = orders.drop(columns=["Discount"])
 print("7.Delete the Discount column:\n", orders)
 
+orders = orders.drop(index=5)
+print("8.Delete Riya's row:\n",orders)
+
