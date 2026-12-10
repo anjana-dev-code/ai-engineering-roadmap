@@ -17,3 +17,7 @@ print("4.Not missing values:\n",sales.notnull())
 print("5.Count non missing values in each column:\n",sales.notnull().sum())
 
 print("6.Remove missing values:\n",sales.dropna())
+
+print("7.Fill missing values with fixed value:\n",sales["City"].fillna("Unknown"))
+sales["Price"] = sales["Price"].fillna(sales["Price"].mean())
+print("8.Fill missing values with the average:\n",sales)
