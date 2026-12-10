@@ -13,3 +13,5 @@ print("1.Dataset:\n", sales)
 
 print("2.Detect missing values:\n",sales.isnull())
 print("3.Count missing values in each column:\n",sales.isnull().sum())
+print("4.Not missing values:\n",sales.notnull())
+print("5.Count non missing values in each column:\n",sales.notnull().sum())
