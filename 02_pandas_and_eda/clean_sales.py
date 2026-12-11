@@ -11,3 +11,6 @@ clean_sales = pd.DataFrame({
 
 clean_sales["City"] = clean_sales["City"].fillna("Unknown")
 print("1.Adding Unknown in place of missing city values:\n",clean_sales)
+
+clean_sales["Price"] = clean_sales["Price"].fillna(clean_sales["Price"].median())
+print("2.Filling missing values using median:\n",clean_sales)
