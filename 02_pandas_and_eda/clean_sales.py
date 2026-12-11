@@ -1,0 +1,13 @@
+import pandas as pd 
+import numpy as np 
+
+clean_sales = pd.DataFrame({
+    "Customer": ["Anaya", "Riya", "Meera", "Aarav", "Kabir", "Diya"],
+    "Product": ["Laptop", "Phone", "Tablet", "Laptop", "Phone", "Tablet"],
+    "Price": [75000, np.nan, 25000, 75000, np.nan, 30000],
+    "Quantity": [1, 2, np.nan, 1, 3, 2],
+    "City": ["Ahmedabad", "Mumbai", np.nan, "Delhi", "Pune", np.nan]
+})
+
+clean_sales["City"] = clean_sales["City"].fillna("Unknown")
+print("1.Adding Unknown in place of missing city values:\n",clean_sales)
