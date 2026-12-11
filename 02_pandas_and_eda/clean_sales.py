@@ -17,3 +17,7 @@ print("2.Filling missing price values using median:\n",clean_sales)
 
 clean_sales["Quantity"] = clean_sales["Quantity"].fillna(clean_sales["Quantity"].median)
 print("3.Filling missing qauntity values using median:\n",clean_sales)
+
+print("4.Clean Dataset:\n",clean_sales)
+
+print("5.Checking any missing values/n",clean_sales.isnull().sum())
