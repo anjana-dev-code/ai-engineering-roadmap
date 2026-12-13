@@ -8,3 +8,5 @@ orders = pd.DataFrame({
 })
 
 print("1.Dataset:\n",orders)
+
+print("2.Checking Duplicate dataset:\n",orders.duplicated())
