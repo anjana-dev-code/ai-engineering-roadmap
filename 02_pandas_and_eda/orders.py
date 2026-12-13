@@ -10,3 +10,5 @@ orders = pd.DataFrame({
 print("1.Dataset:\n",orders)
 
 print("2.Checking Duplicate dataset:\n",orders.duplicated())
+
+print("3.Counting duplicate dataset:",orders.duplicated().sum())
