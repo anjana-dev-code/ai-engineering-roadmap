@@ -14,3 +14,5 @@ print("2.Checking Duplicate dataset:\n",orders.duplicated())
 print("3.Counting duplicate dataset:",orders.duplicated().sum())
 
 print("4.Display duplicate rows:\n",orders[orders.duplicated()])
+
+print("5.Remove duplicates:\n",orders.drop_duplicates())
