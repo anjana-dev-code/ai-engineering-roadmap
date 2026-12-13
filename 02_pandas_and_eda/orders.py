@@ -1,0 +1,10 @@
+import pandas as pd
+
+orders = pd.DataFrame({
+    "Order_ID": [101, 102, 103, 102, 104, 103],
+    "Customer": ["Anaya", "Riya", "Meera", "Riya", "Aarav", "Meera"],
+    "Product": ["Laptop", "Phone", "Tablet", "Phone", "Laptop", "Tablet"],
+    "Price": [75000, 30000, 25000, 30000, 75000, 25000]
+})
+
+print("1.Dataset:\n",orders)
