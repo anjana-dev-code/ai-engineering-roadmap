@@ -11,8 +11,11 @@ print("1.Dataset:\n",orders)
 
 print("2.Checking Duplicate dataset:\n",orders.duplicated())
 
-print("3.Counting duplicate dataset:",orders.duplicated().sum())
+print("3.Counting duplicate dataset:",orders.sum())
 
 print("4.Display duplicate rows:\n",orders[orders.duplicated()])
 
-print("5.Remove duplicates:\n",orders.drop_duplicates())
+orders = orders.drop_duplicates()
+print("5.Remove duplicates:\n",orders)
+
+print("6.Checking Order_ID duplicates:\n",orders.duplicated(subset=["Order_ID"]))
