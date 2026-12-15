@@ -22,3 +22,7 @@ bakery = pd.DataFrame({
 print("1.Dataset:\n",bakery)
 
 print("2.Data type:\n",bakery.dtypes)
+
+bakery["Item_ID"] = bakery["Item_ID"].astype(int)
+bakery["Quantity"] = bakery["Quantity"].astype(int)
+print("3.Coverting values:\n",bakery.dtypes)
