@@ -1,0 +1,24 @@
+import pandas as pd 
+import numpy as np 
+
+bakery = pd.DataFrame({
+    "Item_ID": ["101", "102", "103", "104", "105", "106"],
+    "Item": ["Croissant", "Chocolate Cake", "Donut",
+             "Brownie", "Sourdough Bread", "Muffin"],
+    "Price": ["120", "450", "80", "150", "220", "invalid"],
+    "Quantity": ["12", "5", "20", "10", "8", "15"],
+    "Order_Date": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "invalid"
+    ],
+    "Category": ["Pastry", "Cake", "Donut",
+                 "Dessert", "Bread", "Pastry"]
+})
+
+print("1.Dataset:\n",bakery)
+
+print("2.Data type:\n",bakery.dtypes)
