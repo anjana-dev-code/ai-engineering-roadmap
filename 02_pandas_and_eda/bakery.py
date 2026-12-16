@@ -26,3 +26,9 @@ print("2.Data type:\n",bakery.dtypes)
 bakery["Item_ID"] = bakery["Item_ID"].astype(int)
 bakery["Quantity"] = bakery["Quantity"].astype(int)
 print("3.Coverting values:\n",bakery.dtypes)
+
+bakery["Price"] = pd.to_numeric(
+    bakery["Price"],
+    errors="coerce"
+)
+print("4.Covert values into numerical data types:\n",bakery["Price"])
