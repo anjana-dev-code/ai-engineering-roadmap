@@ -32,3 +32,11 @@ bakery["Price"] = pd.to_numeric(
     errors="coerce"
 )
 print("4.Covert values into numerical data types:\n",bakery["Price"])
+
+bakery["Order_Date"] = pd.to_datetime(
+    bakery["Order_Date"],
+    errors="coerce"
+)
+
+print("5.\n",bakery["Order_Date"])
+print("6:\n",bakery.dtypes)
