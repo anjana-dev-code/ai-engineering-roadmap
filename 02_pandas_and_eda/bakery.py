@@ -47,4 +47,7 @@ print("7.Convert Order_Date using pd.to_datetime() and errors='coerce':\n",baker
 bakery["Year"] = bakery["Order_Date"].dt.year
 print("8.Create a Year column:\n",bakery["Year"])
 
+bakery["Month"] = bakery["Order_Date"].dt.month 
+print("9.Create a month column:\n",bakery["Month"])
+
 
