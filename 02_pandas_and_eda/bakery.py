@@ -36,11 +36,13 @@ print("4.Covert values into numerical data types:\n",bakery["Price"])
 
 print("5.count missing value in price after conversation:",bakery["Price"])
 
+print("6.Fill the invalid Price using the median:,\n",bakery["Price"].median())
+
 bakery["Order_Date"] = pd.to_datetime(
     bakery["Order_Date"],
     errors="coerce"
 )
+print("7.Convert Order_Date using pd.to_datetime() and errors='coerce':\n",bakery["Order_Date"])
 
-print("6.\n",bakery["Order_Date"])
-print("7:\n",bakery.dtypes)
+print("8:\n",bakery.dtypes)
 
