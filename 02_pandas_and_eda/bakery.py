@@ -50,4 +50,5 @@ print("8.Create a Year column:\n",bakery["Year"])
 bakery["Month"] = bakery["Order_Date"].dt.month 
 print("9.Create a month column:\n",bakery["Month"])
 
-
+bakery["Day"] = bakery["Order_Date"].dt.day 
+print("10.Create a day column:\n",bakery["Day"])
