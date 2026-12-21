@@ -22,10 +22,11 @@ bakery = pd.DataFrame({
 print("1.Dataset:\n",bakery)
 
 print("2.Data type:\n",bakery.dtypes)
+print("3.The current data type of Price:",bakery["Price"].dtype)
 
 bakery["Item_ID"] = bakery["Item_ID"].astype(int)
 bakery["Quantity"] = bakery["Quantity"].astype(int)
-print("3.Coverting values:\n",bakery.dtypes)
+print("4.Coverting values:\n",bakery.dtypes)
 
 bakery["Price"] = pd.to_numeric(
     bakery["Price"],
@@ -33,10 +34,13 @@ bakery["Price"] = pd.to_numeric(
 )
 print("4.Covert values into numerical data types:\n",bakery["Price"])
 
+print("5.count missing value in price after conversation:",bakery["Price"])
+
 bakery["Order_Date"] = pd.to_datetime(
     bakery["Order_Date"],
     errors="coerce"
 )
 
-print("5.\n",bakery["Order_Date"])
-print("6:\n",bakery.dtypes)
+print("6.\n",bakery["Order_Date"])
+print("7:\n",bakery.dtypes)
+
