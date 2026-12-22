@@ -32,29 +32,31 @@ bakery["Price"] = pd.to_numeric(
     bakery["Price"],
     errors="coerce"
 )
-print("4.Covert values into numerical data types:\n",bakery["Price"])
+print("5.Covert values into numerical data types:\n",bakery["Price"])
 
-print("5.count missing value in price after conversation:",bakery["Price"].isnull().sum())
+print("6.count missing value in price after conversation:",bakery["Price"].isnull().sum())
 
 bakery["Price"] = bakery["Price"].fillna(
     bakery["Price"].median()
 )
-print("6.Fill the invalid Price using the median:,\n",bakery["Price"])
+print("7.Fill the invalid Price using the median:,\n",bakery["Price"])
 
 bakery["Order_Date"] = pd.to_datetime(
     bakery["Order_Date"],
     errors="coerce"
 )
-print("7.Convert Order_Date using pd.to_datetime() and errors='coerce':\n",bakery["Order_Date"])
+print("8.Convert Order_Date using pd.to_datetime() and errors='coerce':\n",bakery["Order_Date"])
 
 bakery["Year"] = bakery["Order_Date"].dt.year
-print("8.Create a Year column:\n",bakery["Year"])
+print("9.Create a Year column:\n",bakery["Year"])
 
 bakery["Month"] = bakery["Order_Date"].dt.month 
-print("9.Create a month column:\n",bakery["Month"])
+print("10.Create a month column:\n",bakery["Month"])
 
 bakery["Day"] = bakery["Order_Date"].dt.day 
-print("10.Create a day column:\n",bakery["Day"])
+print("11.Create a day column:\n",bakery["Day"])
 
 bakery["Day_Name"] = bakery["Order_Date"].dt.day_name()
-print("11.Create a day name column:\n",bakery["Day_Name"])
+print("12.Create a day name column:\n",bakery["Day_Name"])
+
+print("13.Final dataframe:\n",bakery)
