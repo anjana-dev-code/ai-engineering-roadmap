@@ -26,7 +26,7 @@ print("3.The current data type of Price:",bakery["Price"].dtype)
 
 bakery["Item_ID"] = bakery["Item_ID"].astype(int)
 bakery["Quantity"] = bakery["Quantity"].astype(int)
-print("4.Coverting values:\n",bakery.dtypes)
+print("4.Converting values:\n",bakery.dtypes)
 
 bakery["Price"] = pd.to_numeric(
     bakery["Price"],
@@ -34,9 +34,12 @@ bakery["Price"] = pd.to_numeric(
 )
 print("4.Covert values into numerical data types:\n",bakery["Price"])
 
-print("5.count missing value in price after conversation:",bakery["Price"])
+print("5.count missing value in price after conversation:",bakery["Price"].isnull().sum())
 
-print("6.Fill the invalid Price using the median:,\n",bakery["Price"].median())
+bakery["Price"] = bakery["Price"].fillna(
+    bakery["Price"].median()
+)
+print("6.Fill the invalid Price using the median:,\n",bakery["Price"])
 
 bakery["Order_Date"] = pd.to_datetime(
     bakery["Order_Date"],
@@ -52,3 +55,5 @@ print("9.Create a month column:\n",bakery["Month"])
 
 bakery["Day"] = bakery["Order_Date"].dt.day 
 print("10.Create a day column:\n",bakery["Day"])
+
+print("11.Final Dataframe:\n",bakery)
