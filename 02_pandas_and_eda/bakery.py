@@ -56,4 +56,5 @@ print("9.Create a month column:\n",bakery["Month"])
 bakery["Day"] = bakery["Order_Date"].dt.day 
 print("10.Create a day column:\n",bakery["Day"])
 
-print("11.Final Dataframe:\n",bakery)
+bakery["Day_Name"] = bakery["Order_Date"].dt.day_name()
+print("11.Create a day name column:\n",bakery["Day_Name"])
