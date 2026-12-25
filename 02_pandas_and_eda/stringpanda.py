@@ -28,3 +28,9 @@ bakery = pd.DataFrame({
 })
 
 print(bakery)
+
+bakery["Item"] = bakery["Item"].str.lower()
+print("item name in lower case:\n",bakery["Item"])
+
+bakery["Item"] = bakery["Item"].str.upper()
+print("item name in upper case:\n",bakery["Item"])
