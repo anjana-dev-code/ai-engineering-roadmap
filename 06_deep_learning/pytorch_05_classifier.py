@@ -38,3 +38,12 @@ for epoch in range(20):
 
     print("4.epoch:", epoch + 1)
     print("5.loss:", loss.item())
+
+model.eval() # exam mode
+with torch.no_grad():  # no training
+    scores = model(test_X) # row score (z)
+    probs = torch.sigmoid(scores) # 0 to 1
+    preds = (probs >= 5.0).float() # 1=pass, 0=fail
+    accuracy = (preds == test_y).float().mean()
+
+print("6.test accuracy:",accuracy.item())
