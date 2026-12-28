@@ -1,5 +1,6 @@
 import torch 
 from torch.utils.data import TensorDataset, DataLoader
+import torch.nn as nn 
 
 torch.manual_seed(42)
 
@@ -15,4 +16,13 @@ train_loader = DataLoader(train_data, batch_size=32, shuffle=True)
 print("1.shapes:",X.shape, y.shape)
 print("2.lenth:", len(train_loader))
 
+model = nn.Sequential(
+    nn.Linear(2,8),
+    nn.ReLU(),
+    nn.Linear(8,1)
+)
 
+loss_fn = nn.BCEWithLogitsLoss() #sigmoid + bce
+optimizer = torch.optim.Adam(model.parameters(), lr= 0.01) #coach
+
+print("3.3 students' score:",model(train_X[:3]).shape)
