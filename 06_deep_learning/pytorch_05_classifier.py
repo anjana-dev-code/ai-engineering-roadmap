@@ -26,3 +26,15 @@ loss_fn = nn.BCEWithLogitsLoss() #sigmoid + bce
 optimizer = torch.optim.Adam(model.parameters(), lr= 0.01) #coach
 
 print("3.3 students' score:",model(train_X[:3]).shape)
+
+for epoch in range(20):
+    for xb, yb in train_loader:
+        pred = model(xb) # forward
+        loss = loss_fn(pred, yb) # how much wrong
+
+        optimizer.zero_grad() # old gradients cleaned
+        loss.backward() # new gradients
+        optimizer.step() # correct a weight
+
+    print("4.epoch:", epoch + 1)
+    print("5.loss:", loss.item())
