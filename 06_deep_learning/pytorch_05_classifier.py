@@ -43,7 +43,18 @@ model.eval() # exam mode
 with torch.no_grad():  # no training
     scores = model(test_X) # row score (z)
     probs = torch.sigmoid(scores) # 0 to 1
-    preds = (probs >= 5.0).float() # 1=pass, 0=fail
+    preds = (probs >= 0.5).float() # 1=pass, 0=fail
     accuracy = (preds == test_y).float().mean()
 
 print("6.test accuracy:",accuracy.item())
+
+torch.save(model.state_dict(), "pass_fail_model_pt") #save
+
+new_model = nn.Sequential(nn.Linear(2,8), nn.ReLU(), nn.Linear(8,1))
+new_model.load_state_dict(torch.load("pass_fail_model_pt")) #load
+new_model.eval()
+
+student = torch.tensor([[6.0, 3.0]])
+with torch.no_grad():
+    print("7.pass chance:", torch.sigmoid(new_model(student)).item())
+
