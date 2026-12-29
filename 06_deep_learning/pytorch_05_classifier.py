@@ -58,3 +58,6 @@ student = torch.tensor([[6.0, 3.0]])
 with torch.no_grad():
     print("7.pass chance:", torch.sigmoid(new_model(student)).item())
 
+strong = torch.tensor([[9.0, 8.0]])
+with torch.no_grad():
+    print("8. passing chances:", torch.sigmoid(new_model(strong)).item())
