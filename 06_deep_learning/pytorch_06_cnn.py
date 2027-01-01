@@ -39,3 +39,10 @@ for epoch in range(20):
     optimizer.step()
 
     print("3.epoch:", epoch + 1, "loss:", loss.item())
+
+model.eval()
+with torch.no_grad():
+    preds = (torch.sigmoid(model(test_X)) >= 0.5).float()
+    accuracy = (preds == test_y).float().mean()
+
+print("4.test accuracy:", accuracy.item())
