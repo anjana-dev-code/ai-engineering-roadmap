@@ -22,4 +22,20 @@ model = nn.Sequential(
 )
 
 print("1.X shape:",X.shape)
-print("2.output shape:", model(X[:3]).shape)
+print("2.output shape:", model(X[:5]).shape)
+
+train_X, test_X = X[:160], X[160:]
+train_y, test_y = y[:160], y[160:]
+
+loss_fn = nn.BCEWithLogitsLoss()
+optimizer = torch.optim.Adam(model.parameters(), lr=0.01)
+
+for epoch in range(20):
+    pred = model(train_X)
+    loss = loss_fn(pred, train_y)
+
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+
+    print("3.epoch:", epoch + 1, "loss:", loss.item())
